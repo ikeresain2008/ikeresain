@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Servicios de Creación de Contenido con IA</title>
+  <style>
+    :root{
+      --bg: #0b1220;
+      --card: #141b2b;
+      --text: #e9eaf7;
+      --muted: #aab4d8;
+      --primary: #6e8bff;
+      --btnText: #0b1220;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; background: linear-gradient(135deg, #0b1220 0%, #1a1f2e 60%, #0b1220 100%); color: var(--text); }
+    .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px 60px; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.08); position: sticky; top: 0; background: rgba(11,18,32,.92); backdrop-filter: saturate(1.2) blur(6px); z-index: 10; }
+    .logo { display: flex; align-items: center; gap: 12px; font-weight: 700; }
+    .logo-icon { width: 28px; height: 28px; border-radius: 6px; background: linear-gradient(135deg, #6e8bff, #22d3ee); }
+    nav a { color: #d8e0ff; text-decoration: none; margin: 0 12px; font-size: 14px; opacity: .9; }
+    main { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 28px; align-items: center; padding: 40px 0; }
+    .card { background: rgba(20,26,43,.92); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 28px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+    h1 { font-size: 34px; line-height: 1.2; margin: 8px 0 14px; font-weight: 800; letter-spacing: -.5px; }
+    .sub { color: var(--muted); font-size: 15px; margin-bottom: 18px; }
+    ul.bullets { padding-left: 20px; margin: 0 0 18px; }
+    ul.bullets li { margin: 8px 0; position: relative; padding-left: 6px; }
+    ul.bullets li::before { content: "✓"; color: #8bd36e; position: relative; left: -14px; font-weight: 700; }
+    .cta { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; border: none; cursor: pointer; background: var(--primary); color: #0c0e1a; font-weight: 700; text-decoration: none; }
+    .cta:hover { filter: brightness(0.95); }
+    .form-wrap { display: flex; flex-direction: column; gap: 14px; }
+    iframe { width: 100%; min-height: 420px; border: 1px solid rgba(255,255,255,.15); border-radius: 12px; background: #fff; }
+    @media (max-width: 980px) {
+      main { grid-template-columns: 1fr; padding: 20px 0; }
+      h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo" aria-label="Logo de la empresa">
+      <div class="logo-icon"></div>
+      <span>IA Content Studio</span>
+    </div>
+    <nav aria-label="Navegación principal">
+      <a href="#beneficios">Beneficios</a>
+      <a href="#form">Empieza</a>
+      <a href="#nosotros">Nosotros</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <main>
+      <section class="card" aria-label="Encabezado y beneficios">
+        <span class="sub" style="display:block;">Contenido escalable creado con IA para tu marca</span>
+        <h1>Desata el poder de la IA para crear contenido de alto rendimiento</h1>
+        <p class="sub" id="beneficios">Obtén textos, guiones, posts y vídeos optimizados para SEO, listos para publicar en minutos.</p>
+        <ul class="bullets" aria-labelledby="beneficios">
+          <li>Contenido rápido y consistente para blogs, newsletters y redes</li>
+          <li>Guiones y vídeos optimizados para conversión</li>
+          <li>Procesos automatizados de brainstorming y revisión editorial</li>
+        </ul>
+        <a href="#form" class="cta" aria-label="Empezar ahora y recibir formulario">Empieza ahora</a>
+      </section>
+
+      <section class="card" id="form" aria-label="Formulario de captura de leads">
+        <div class="form-wrap">
+          <iframe src="FORM_IFRAME_URL" title="Formulario de captación de leads" scrolling="auto" allow="camera; microphone; clipboard-write" sandbox="allow-scripts allow-same-origin" loading="lazy"></iframe>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
